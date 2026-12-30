@@ -1,17 +1,13 @@
 {
-  "name": "my-marketplace",
+  "name": "claude-marketplace",
   "owner": {
-    "name": "Your Name"
+    "name": "Manikan21"
   },
   "plugins": [
     {
-      "name": "my-plugin",
-      "description": "What your plugin does",
-      "source": {
-        "source": "git-subdir",
-        "url": "https://github.com",
-        "path": "path/to/plugin-folder"
-      }
+      "name": "code-review",
+      "description": "Plugin description",
+      "source": "./code-review"
     }
   ]
 }
