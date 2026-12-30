@@ -5,9 +5,89 @@
   },
   "plugins": [
     {
-      "name": "code-review",
-      "description": "Plugin description",
-      "source": "./code-review"
+      "name": "cli-a2a",
+      "description": "CLI A2A skill",
+      "source": "./cli-a2a"
+    },
+    {
+      "name": "cli-backup-sync",
+      "description": "CLI backup and sync skill",
+      "source": "./cli-backup-sync"
+    },
+    {
+      "name": "cli-batches",
+      "description": "CLI batches skill",
+      "source": "./cli-batches"
+    },
+    {
+      "name": "cli-chat",
+      "description": "CLI chat skill",
+      "source": "./cli-chat"
+    },
+    {
+      "name": "cli-compression",
+      "description": "CLI compression skill",
+      "source": "./cli-compression"
+    },
+    {
+      "name": "cli-contexts",
+      "description": "CLI contexts skill",
+      "source": "./cli-contexts"
+    },
+    {
+      "name": "cli-cost-usage",
+      "description": "CLI cost and usage skill",
+      "source": "./cli-cost-usage"
+    },
+    {
+      "name": "cli-eval",
+      "description": "CLI evaluation skill",
+      "source": "./cli-eval"
+    },
+    {
+      "name": "cli-health",
+      "description": "CLI health skill",
+      "source": "./cli-health"
+    },
+    {
+      "name": "cli-keys",
+      "description": "CLI keys skill",
+      "source": "./cli-keys"
+    },
+    {
+      "name": "cli-mcp",
+      "description": "CLI MCP skill",
+      "source": "./cli-mcp"
+    },
+    {
+      "name": "cli-models",
+      "description": "CLI models skill",
+      "source": "./cli-models"
+    },
+    {
+      "name": "cli-plugins-skills",
+      "description": "CLI plugins and skills",
+      "source": "./cli-plugins-skills"
+    },
+    {
+      "name": "cli-policy-audit",
+      "description": "CLI policy audit skill",
+      "source": "./cli-policy-audit"
+    },
+    {
+      "name": "cli-providers",
+      "description": "CLI providers skill",
+      "source": "./cli-providers"
+    },
+    {
+      "name": "cli-resilience",
+      "description": "CLI resilience skill",
+      "source": "./cli-resilience"
+    },
+    {
+      "name": "cli-routing",
+      "description": "CLI routing skill",
+      "source": "./cli-routing"
     }
   ]
 }
